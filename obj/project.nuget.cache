@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+V9Dy7OQIvQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\scott\\source\\repos\\GuitarShopApi\\GuitarShopApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\scott\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\scott\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
